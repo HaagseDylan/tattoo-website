@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ink Portugal - Tattoo Artist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ink Portugal</h1>
+        <p data-lang="en">Unique Tattoos Crafted in Portugal</p>
+        <p data-lang="pt">Tatuagens Únicas Criadas em Portugal</p>
+        <p data-lang="nl">Unieke Tatoeages Gemaakt in Portugal</p>
+
+        <!-- Taal switcher -->
+        <div id="language-switcher">
+            <select id="language-select" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+                <option value="nl">Nederlands</option>
+            </select>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home" data-lang="en">Home</a><a href="#home" data-lang="pt" style="display:none;">Início</a><a href="#home" data-lang="nl" style="display:none;">Home</a></li>
+            <li><a href="#pricing" data-lang="en">Pricing</a><a href="#pricing" data-lang="pt" style="display:none;">Preços</a><a href="#pricing" data-lang="nl" style="display:none;">Prijzen</a></li>
+            <li><a href="#appointment" data-lang="en">Appointment</a><a href="#appointment" data-lang="pt" style="display:none;">Agendamento</a><a href="#appointment" data-lang="nl" style="display:none;">Afspraak</a></li>
+            <li><a href="#contact" data-lang="en">Contact</a><a href="#contact" data-lang="pt" style="display:none;">Contato</a><a href="#contact" data-lang="nl" style="display:none;">Contact</a></li>
+            <li><a href="#about" data-lang="en">About Us</a><a href="#about" data-lang="pt" style="display:none;">Sobre Nós</a><a href="#about" data-lang="nl" style="display:none;">Over Ons</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h2 data-lang="en">Welcome to Ink Portugal</h2>
+            <h2 data-lang="pt">Bem-vindo ao Ink Portugal</h2>
+            <h2 data-lang="nl">Welkom bij Ink Portugal</h2>
+            <p data-lang="en">Discover unique tattoo designs crafted with passion in the heart of Portugal.</p>
+            <p data-lang="pt">Descubra designs de tatuagens únicos criados com paixão no coração de Portugal.</p>
+            <p data-lang="nl">Ontdek unieke tatoeage-ontwerpen gemaakt met passie in het hart van Portugal.</p>
+            <img src="https://via.placeholder.com/350x250?text=Tattoo+Design+1" alt="Tattoo Design 1">
+            <img src="https://via.placeholder.com/350x250?text=Tattoo+Design+2" alt="Tattoo Design 2">
+        </section>
+
+        <section id="pricing">
+            <h2 data-lang="en">Pricing</h2>
+            <h2 data-lang="pt">Preços</h2>
+            <h2 data-lang="nl">Prijzen</h2>
+            <p data-lang="en">Our prices start from €50 for small tattoos, with custom quotes for larger designs.</p>
+            <p data-lang="pt">Nossos preços começam a partir de €50 para tatuagens pequenas, com orçamentos personalizados para designs maiores.</p>
+            <p data-lang="nl">Onze prijzen beginnen vanaf €50 voor kleine tatoeages, met offertes op maat voor grotere ontwerpen.</p>
+            <img src="https://via.placeholder.com/350x250?text=Pricing+Chart" alt="Pricing Chart">
+        </section>
+
+        <section id="appointment">
+            <h2 data-lang="en">Book an Appointment</h2>
+            <h2 data-lang="pt">Agende uma Consulta</h2>
+            <h2 data-lang="nl">Boek een Afspraak</h2>
+            <p data-lang="en">Schedule your tattoo session with our artists today.</p>
+            <p data-lang="pt">Agende sua sessão de tatuagem com nossos artistas hoje.</p>
+            <p data-lang="nl">Plan je tatoeagesessie met onze kunstenaars vandaag.</p>
+            <img src="https://via.placeholder.com/350x250?text=Appointment+Calendar" alt="Appointment Calendar">
+        </section>
+
+        <section id="contact">
+            <h2 data-lang="en">Contact Us</h2>
+            <h2 data-lang="pt">Contate-nos</h2>
+            <h2 data-lang="nl">Neem Contact Op</h2>
+            <p data-lang="en">Email: info@inkportugal.com | Phone: +351 123 456 789</p>
+            <p data-lang="pt">Email: info@inkportugal.com | Telefone: +351 123 456 789</p>
+            <p data-lang="nl">Email: info@inkportugal.com | Telefoon: +351 123 456 789</p>
+            <img src="https://via.placeholder.com/350x250?text=Contact+Map" alt="Contact Map">
+        </section>
+
+        <section id="about">
+            <h2 data-lang="en">About Us</h2>
+            <h2 data-lang="pt">Sobre Nós</h2>
+            <h2 data-lang="nl">Over Ons</h2>
+            <p data-lang="en">We are a team of passionate tattoo artists based in Lisbon, creating unique designs since 2015.</p>
+            <p data-lang="pt">Somos uma equipe de artistas de tatuagem apaixonados baseados em Lisboa, criando designs únicos desde 2015.</p>
+            <p data-lang="nl">Wij zijn een team van gepassioneerde tatoeagekunstenaars gevestigd in Lissabon, die sinds 2015 unieke ontwerpen maken.</p>
+            <img src="https://via.placeholder.com/350x250?text=Artist+Photo" alt="Artist Photo">
+        </section>
+    </main>
+
+    <footer>
+        <p data-lang="en">&copy; 2025 Ink Portugal. All rights reserved.</p>
+        <p data-lang="pt">&copy; 2025 Ink Portugal. Todos os direitos reservados.</p>
+        <p data-lang="nl">&copy; 2025 Ink Portugal. Alle rechten voorbehouden.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+
+</body>
+</html>
